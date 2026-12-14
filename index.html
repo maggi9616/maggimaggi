@@ -418,13 +418,14 @@ startPortrait(frame) {
   }).observe(frame);
   function hideHello(){ hello.classList.remove('on'); setTimeout(function(){ hello.removeAttribute('src'); hello.load(); },300); }
 
+  function waitTap(fn){ var ev=['touchend','click','keydown'], go=function(){ ev.forEach(function(e){ document.removeEventListener(e,go,true); }); fn(); }; ev.forEach(function(e){ document.addEventListener(e,go,true); }); }
   function loopMode(){
     // phones (and older browsers): the loop gets ready during the welcome and takes over the moment it ends
     var prep=function(){ if(!vid.src){ vid.src=A.loop; vid.preload='auto'; vid.load(); } };
     onHelloPlay=prep;
     vid.addEventListener('playing',function(){ vid.classList.add('on'); if(helloDone) hideHello(); },{once:true});
     onHelloEnd=function(){ prep();
-      new IntersectionObserver(function(en){ en[0].isIntersecting?vid.play().catch(function(){ hideHello(); }):vid.pause(); }).observe(frame); };
+      new IntersectionObserver(function(en){ en[0].isIntersecting?vid.play().catch(function(){ hideHello(); waitTap(function(){ vid.play().catch(function(){}); }); }):vid.pause(); }).observe(frame); };
     if(hello.currentTime>0) prep();
     if(helloDone) onHelloEnd();
   }
