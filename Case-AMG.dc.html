@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Auto Millennium Group — Maggi Joseph</title>
+<script src="vendor/react.production.min.js"></script><script src="vendor/react-dom.production.min.js"></script><script src="runtime.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500&amp;family=JetBrains+Mono:wght@400&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#08080A}
+a{color:#E8E9EC;text-decoration:none}a:hover{color:#FFFFFF}
+.mono{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+.pill{display:inline-flex;align-items:center;min-height:44px;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:0 18px;background:rgba(8,8,10,.35);color:#FFFFFF;cursor:pointer;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+.tool{display:inline-flex;align-items:center;gap:10px;border:1px solid #2A2C31;border-radius:999px;padding:6px 16px 6px 7px;font-size:15px;color:#E8E9EC}
+.nx .t{transition:padding .5s}.nx:hover .t{padding-left:18px}
+@media(max-width:900px){.brief{grid-template-columns:minmax(0,1fr)!important;gap:48px!important;padding:90px 20px 80px!important}.lead{font-size:26px!important}.ch{padding:64px 20px 20px!important}.ch h2{font-size:32px!important}.ch p{margin:0!important}.duo{grid-template-columns:minmax(0,1fr)!important;padding:12px 20px!important}.bar{padding:14px 18px!important}.ttl{left:20px!important;right:20px!important;bottom:40px!important}.ttl h1{font-size:clamp(40px,11vw,96px)!important}.nx .t{font-size:clamp(36px,10vw,88px)!important}.nx{padding:44px 20px 100px!important;margin-top:90px!important}}
+@media(max-width:600px){.hero{aspect-ratio:auto!important;max-height:none!important;padding-top:62px;background:#08080A!important}.hero .hm,.hero .csv{position:relative!important;display:block;inset:auto!important;width:100%!important;height:auto!important;aspect-ratio:16/9}.hero .hg{display:none}.ttl{position:static!important;padding:26px 20px 6px}.ttl h1{margin-top:12px!important}.rcap{position:static!important;padding:18px 20px 0}.rbt{position:static!important;padding:14px 20px 6px}}
+</style>
+</helmet>
+<div style="background:#08080A;color:#E8E9EC;font-family:'Inter Tight',sans-serif;-webkit-font-smoothing:antialiased;min-height:100vh">
+<div class="bar" style="position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:18px 40px;background:linear-gradient(180deg,rgba(8,8,10,.75),rgba(8,8,10,0))">
+<a class="pill" href="Main.dc.html">← All work</a><span class="mono" style="color:#6E7078">02 / 10</span><a class="pill" href="Main.dc.html" aria-label="Next project">→</a>
+</div>
+<section class="hero" style="position:relative;width:100%;aspect-ratio:16/9;max-height:100vh;overflow:hidden;background:#000000">
+<video class="csv" src="{{reelSrc}}" muted="muted" autoplay="autoplay" loop="loop" playsinline="playsinline" preload="auto" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video>
+<sc-if value="{{cover}}" hint-placeholder-val="{{ true }}">
+<img src="assets/b09e911346a7f3d89c926efec45fea29.webp" alt="Auto Millennium Group key visual" class="hm" fetchpriority="high" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+<div class="hg" style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,8,10,.1) 45%,rgba(8,8,10,.85))"></div>
+<div class="ttl" style="position:absolute;left:40px;right:40px;bottom:56px"><div class="mono" style="color:#D7FF5A">Brand identity · Company profile · Campaigns</div><h1 style="margin:18px 0 0;font-weight:300;font-size:112px;line-height:.92;letter-spacing:-0.05em;color:#FFFFFF">Auto Millennium Group</h1></div>
+</sc-if>
+<sc-if value="{{stalled}}" hint-placeholder-val="{{ false }}">
+<div class="rbt" style="position:absolute;right:40px;bottom:40px;display:flex;gap:10px"><button type="button" class="pill" onClick="{{replay}}">Play reel</button></div>
+</sc-if>
+<sc-if value="{{playing}}" hint-placeholder-val="{{ false }}">
+<div class="mono rcap" style="position:absolute;left:40px;bottom:50px;color:#A6A8AF">Auto Millennium Group — Brand, print &amp; digital</div>
+<div class="rbt" style="position:absolute;right:40px;bottom:40px;display:flex;gap:10px"><button type="button" class="pill" onClick="{{replay}}">Replay</button></div>
+</sc-if>
+</section>
+<section class="brief" style="max-width:1320px;margin:0 auto;padding:140px 40px 120px;display:grid;grid-template-columns:7fr 5fr;gap:80px">
+<p class="lead" style="margin:0;font-weight:300;font-size:34px;line-height:1.3;color:#FFFFFF;letter-spacing:-0.01em">The first complete brand identity for Auto Millennium Group, the largest automotive customization factory in the Middle East: the silver Summit symbol, a black, silver and white system, and everything built on it, from the company profile to photography, screens and social.</p>
+<div>
+<div class="mono" style="color:#6E7078;margin-bottom:10px">Role</div><p style="font-size:17px;line-height:1.55;margin:0 0 30px">Art direction · Brand identity · Print · Digital</p>
+<div class="mono" style="color:#6E7078;margin-bottom:10px">Deliverables</div><p style="font-size:17px;line-height:1.55;margin:0 0 30px">Brand guidelines · Company profile · Photography direction · Social media · Digital outdoor and exhibition screens</p>
+<div class="mono" style="color:#6E7078;margin-bottom:10px">Tools</div>
+<div style="display:flex;gap:10px;flex-wrap:wrap"><span class="tool"><img src="assets/3055c1413dc1844ba42bf2821210e755.svg" alt="" width="28" height="28" style="width:28px;height:28px;display:block">Photoshop</span><span class="tool"><img src="assets/e99cbffd81afe529ef66400aa5980fcb.svg" alt="" width="28" height="28" style="width:28px;height:28px;display:block">Illustrator</span><span class="tool"><img src="assets/2da40ea8f3af50e350e2ef752dd204e6.svg" alt="" width="28" height="28" style="width:28px;height:28px;display:block">InDesign</span><span class="tool"><img src="assets/b36c3d1ab4281626347c9450ae1e140a.svg" alt="" width="28" height="28" style="width:28px;height:28px;display:block">Lightroom</span><span class="tool"><img src="assets/6bc6bb5eb4a39b980d02126f80effd2c.svg" alt="" width="28" height="28" style="width:28px;height:28px;display:block">After Effects</span></div>
+</div>
+</section>
+<div class="ch" style="max-width:1320px;margin:0 auto;padding:80px 40px 28px;display:flex;flex-wrap:wrap;align-items:baseline;gap:28px;border-top:1px solid #1C1D21"><span class="mono" style="color:#D7FF5A">01</span><h2 style="margin:0;font-weight:300;font-size:48px;letter-spacing:-0.03em;color:#FFFFFF">Identity</h2><p style="margin:0 0 0 auto;max-width:380px;color:#A6A8AF;line-height:1.55;font-size:16px">Three triangles for Transform, Protect and Perfect, with the vehicle as the diamond at the centre. Black, silver and white only.</p></div>
+<section style="position:relative;background:#05080A;">
+<img src="assets/ead374eb251d34664aeea63621fec347.webp" alt="Logo on black, white and graphite" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#D7FF5A">01</span><span class="mono" style="color:#E8E9EC">Logo variations</span></div>
+<span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E7078">01 / 16</span>
+</section>
+<section style="position:relative;background:#05080A;">
+<img src="assets/887d94325482c2cf9e7d1ad544961735.webp" alt="Black, silver and white colour bars" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#D7FF5A">01</span><span class="mono" style="color:#E8E9EC">Colour</span></div>
+<span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E7078">02 / 16</span>
+</section>
+<section style="position:relative;background:#05080A;">
+<img src="assets/7490de1372775e3c88d75c74e9272ff5.webp" alt="Titles, body and Arabic typography" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#D7FF5A">01</span><span class="mono" style="color:#E8E9EC">Typography</span></div>
+<span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E7078">03 / 16</span>
+</section>
+<section style="position:relative;background:#05080A;">
+<img src="assets/9f23e6e0ae86c18d32a1997469362c85.webp" alt="Logo misuse examples" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#D7FF5A">01</span><span class="mono" style="color:#E8E9EC">Logo — don’t</span></div>
+<span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E7078">04 / 16</span>
+</section>
+<div class="ch" style="max-width:1320px;margin:0 auto;padding:80px 40px 28px;display:flex;flex-wrap:wrap;align-items:baseline;gap:28px;border-top:1px solid #1C1D21"><span class="mono" style="color:#D7FF5A">02</span><h2 style="margin:0;font-weight:300;font-size:48px;letter-spacing:-0.03em;color:#FFFFFF">Company profile</h2><p style="margin:0 0 0 auto;max-width:380px;color:#A6A8AF;line-height:1.55;font-size:16px">A landscape profile that tells the whole group story, from the factory to VTX, AutoCare360 and Rhinomotive.</p></div>
+<section style="position:relative;background:#05080A;">
+<img src="assets/5ed1ae476f516f7d50165d2db8f056fe.webp" alt="Company profile booklet open on a table" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#D7FF5A">02</span><span class="mono" style="color:#E8E9EC">Printed profile</span></div>
+<span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E7078">05 / 16</span>
+</section>
+<section style="position:relative;background:#0A0B0D;padding:64px 72px;">
+<img src="assets/c29cb24f46ff1bdf1d15f06ff017ec86.webp" alt="About us spread" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#D7FF5A">02</span><span class="mono" style="color:#E8E9EC">About us</span></div>
+<span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E7078">06 / 16</span>
+</section>
+<section style="position:relative;background:#0A0B0D;padding:64px 72px;">
+<img src="assets/6197ab7980a32c398dbaf710a29ea7a4.webp" alt="AutoCare360 spread" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#D7FF5A">02</span><span class="mono" style="color:#E8E9EC">AutoCare360</span></div>
+<span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E7078">07 / 16</span>
+</section>
+<section style="position:relative;background:#05080A;">
+<img src="assets/04463fcec1f4b3317aea532411c4b28a.webp" alt="Company profile mockup" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#D7FF5A">02</span><span class="mono" style="color:#E8E9EC">Profile mockup</span></div>
+<span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E7078">08 / 16</span>
+</section>
+<div class="ch" style="max-width:1320px;margin:0 auto;padding:80px 40px 28px;display:flex;flex-wrap:wrap;align-items:baseline;gap:28px;border-top:1px solid #1C1D21"><span class="mono" style="color:#D7FF5A">03</span><h2 style="margin:0;font-weight:300;font-size:48px;letter-spacing:-0.03em;color:#FFFFFF">Photography</h2><p style="margin:0 0 0 auto;max-width:380px;color:#A6A8AF;line-height:1.55;font-size:16px">Art direction for the studio shoots: the cars the factory builds, shot and edited to one look.</p></div>
+<section style="position:relative;background:#05080A;">
+<img src="assets/cde829bf4cb8aef8d48fba13115e9bc0.webp" alt="Bugatti Chiron in the studio" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#D7FF5A">03</span><span class="mono" style="color:#E8E9EC">Bugatti Chiron</span></div>
+<span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E7078">09 / 16</span>
+</section>
+<section style="position:relative;background:#05080A;">
+<img src="assets/49934e677742aad281538ed9454eaa5d.webp" alt="Porsche GT3 RS with Auto Millennium Group plate" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#D7FF5A">03</span><span class="mono" style="color:#E8E9EC">Porsche GT3 RS</span></div>
+<span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E7078">10 / 16</span>
+</section>
+<section style="position:relative;background:#05080A;">
+<img src="assets/03e740dfeb85d31e223a009f630e3f12.webp" alt="Bentley Mulsanne bonnet mascot" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#D7FF5A">03</span><span class="mono" style="color:#E8E9EC">Bentley Mulsanne</span></div>
+<span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E7078">11 / 16</span>
+</section>
+<div class="ch" style="max-width:1320px;margin:0 auto;padding:80px 40px 28px;display:flex;flex-wrap:wrap;align-items:baseline;gap:28px;border-top:1px solid #1C1D21"><span class="mono" style="color:#D7FF5A">04</span><h2 style="margin:0;font-weight:300;font-size:48px;letter-spacing:-0.03em;color:#FFFFFF">Screens &amp; social</h2><p style="margin:0 0 0 auto;max-width:380px;color:#A6A8AF;line-height:1.55;font-size:16px">The identity in motion: outdoor screens, exhibition walls and the group’s social channels.</p></div>
+<section style="position:relative;background:#05080A;">
+<img src="assets/c6f1eb5a4d38037ea8b40e7a31a04991.webp" alt="Digital screen at The Beach, JBR" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#D7FF5A">04</span><span class="mono" style="color:#E8E9EC">Digital outdoor — JBR</span></div>
+<span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E7078">12 / 16</span>
+</section>
+<section style="position:relative;background:#05080A;">
+<img src="assets/545f4c6bc6f8a97a7c74c2ee92a7267d.webp" alt="Exhibition LED wall" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#D7FF5A">04</span><span class="mono" style="color:#E8E9EC">Exhibition LED wall</span></div>
+<span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E7078">13 / 16</span>
+</section>
+<section style="position:relative;background:#05080A;">
+<img src="assets/502fbfcbdba364bade08c61b9f4df6d1.webp" alt="Instagram profile and posts" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#D7FF5A">04</span><span class="mono" style="color:#E8E9EC">Social</span></div>
+<span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E7078">14 / 16</span>
+</section>
+<div class="ch" style="max-width:1320px;margin:0 auto;padding:80px 40px 28px;display:flex;flex-wrap:wrap;align-items:baseline;gap:28px;border-top:1px solid #1C1D21"><span class="mono" style="color:#D7FF5A">05</span><h2 style="margin:0;font-weight:300;font-size:48px;letter-spacing:-0.03em;color:#FFFFFF">Recognition</h2><p style="margin:0 0 0 auto;max-width:380px;color:#A6A8AF;line-height:1.55;font-size:16px">A Guinness World Records title for the group, and a Star Performer award along the way.</p></div>
+<section style="position:relative;background:#05080A;">
+<img src="assets/a3d675768ea63a8bfb1c521afac70170.webp" alt="Guinness World Records certificate" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#D7FF5A">05</span><span class="mono" style="color:#E8E9EC">Guinness World Records title</span></div>
+<span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E7078">15 / 16</span>
+</section>
+<section style="position:relative;background:#05080A;">
+<img src="assets/70d880553fabaf9fecc31eb7a1f452c1.webp" alt="Star Performer trophy and certificate" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#D7FF5A">05</span><span class="mono" style="color:#E8E9EC">Star Performer</span></div>
+<span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E7078">16 / 16</span>
+</section>
+<div class="ch" style="max-width:1320px;margin:0 auto;padding:80px 40px 28px;display:flex;flex-wrap:wrap;align-items:baseline;gap:28px;border-top:1px solid #1C1D21"><span class="mono" style="color:#D7FF5A">06</span><h2 style="margin:0;font-weight:300;font-size:48px;letter-spacing:-0.03em;color:#FFFFFF">Behind the scenes</h2><p style="margin:0 0 0 auto;max-width:380px;color:#A6A8AF;line-height:1.55;font-size:16px">From the unedited shot to the final edit.</p></div>
+<div class="duo" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:16px 40px;max-width:1600px;margin:0 auto">
+<figure style="margin:0"><div style="background:#0E0F12;border-radius:4px;overflow:hidden;aspect-ratio:3/2"><img src="assets/586f42d1ed599eb74e9ec8cfe00c9d6d.webp" alt="Unedited photo of a Porsche steering wheel" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div><figcaption class="mono" style="padding:14px 2px 0;color:#6E7078">Unedited</figcaption></figure>
+<figure style="margin:0"><div style="background:#0E0F12;border-radius:4px;overflow:hidden;aspect-ratio:3/2"><img src="assets/743b887765f76ed1a099b4412972a323.webp" alt="Edited photo of a Porsche steering wheel" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div><figcaption class="mono" style="padding:14px 2px 0;color:#6E7078">Final edit</figcaption></figure>
+</div>
+<a class="nx" href="Main.dc.html" style="display:block;max-width:1320px;margin:140px auto 0;padding:56px 40px 140px;border-top:1px solid #1C1D21"><div class="mono" style="color:#6E7078">Next project →</div><div class="t" style="font-weight:300;font-size:88px;letter-spacing:-0.045em;line-height:1;color:#FFFFFF;margin-top:22px">Sun &amp; Sand Sports</div></a>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 1440, "height": 19500}}'>
+class Component extends DCLogic {
+constructor(p) { super(p); var sm = false; try { sm = Math.min(window.screen.width, window.screen.height) < 600; } catch (e) {} this.src = sm ? 'assets/c9ee86c983c905cb9b53ae73493e5570.mp4' : 'assets/192e3d5e4487db3d787fc6d18db1f20f.mp4'; this.state = { playing: false, stalled: false }; }
+componentDidMount() { this.onR = () => this.check(); window.addEventListener('resize', this.onR); document.addEventListener('visibilitychange', this.onR); this.bind(); }
+componentWillUnmount() { clearInterval(this.bi); clearTimeout(this.ts); window.removeEventListener('resize', this.onR); document.removeEventListener('visibilitychange', this.onR); }
+vid() { try { return document.querySelector('video.csv'); } catch (e) { return null; } }
+bind() {
+  var n = 0;
+  this.bi = setInterval(() => {
+    var v = this.vid();
+    if (!v) { if (++n < 80) return; clearInterval(this.bi); return; }
+    clearInterval(this.bi);
+    var go = () => { clearTimeout(this.ts); if (!this.state.playing) this.setState({ playing: true, stalled: false }); };
+    v.addEventListener('playing', go);
+    if (!v.paused && v.readyState >= 3) go();
+    this.go = go;
+    this.tryPlay();
+    this.ts = setTimeout(() => { if (!this.state.playing) this.setState({ stalled: true }); }, 5000);
+  }, 100);
+}
+tryPlay() { try { var v = this.vid(); if (v) { v.muted = true; var r = v.play(); if (r && r.catch) r.catch(function () {}); } } catch (e) {} }
+check() {
+  var shown = window.innerWidth > 0 && window.innerHeight > 0 && document.visibilityState !== 'hidden';
+  if (shown) { this.tryPlay(); } else { try { var v = this.vid(); if (v) v.pause(); } catch (e) {} }
+}
+renderVals() {
+  return { reelSrc: this.src, playing: this.state.playing, cover: !this.state.playing, stalled: !this.state.playing && this.state.stalled,
+    replay: () => { try { var v = this.vid(); if (v) v.currentTime = 0; } catch (e) {} this.tryPlay(); } };
+}
+}
+</script>
+</body>
+</html>

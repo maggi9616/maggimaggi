@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mohammed Bin Rashid Library — Maggi Joseph</title>
+<script src="vendor/react.production.min.js"></script><script src="vendor/react-dom.production.min.js"></script><script src="runtime.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500&amp;family=JetBrains+Mono:wght@400&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#08080A}
+a{color:#E8E9EC;text-decoration:none}a:hover{color:#FFFFFF}
+.mono{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+.pill{display:inline-flex;align-items:center;min-height:44px;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:0 18px;background:rgba(8,8,10,.35);color:#FFFFFF;cursor:pointer;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+.tool{display:inline-flex;align-items:center;gap:10px;border:1px solid #2A2C31;border-radius:999px;padding:6px 16px 6px 7px;font-size:15px;color:#E8E9EC}
+.nx .t{transition:padding .5s}.nx:hover .t{padding-left:18px}
+@media(max-width:900px){.brief{grid-template-columns:minmax(0,1fr)!important;gap:48px!important;padding:90px 20px 80px!important}.lead{font-size:26px!important}.ch{padding:64px 20px 20px!important}.ch h2{font-size:32px!important}.ch p{margin:0!important}.duo{grid-template-columns:minmax(0,1fr)!important;padding:12px 20px!important}.bar{padding:14px 18px!important}.ttl{left:20px!important;right:20px!important;bottom:40px!important}.ttl h1{font-size:clamp(40px,11vw,96px)!important}.nx .t{font-size:clamp(36px,10vw,88px)!important}.nx{padding:44px 20px 100px!important;margin-top:90px!important}}
+@media(max-width:600px){.hero{aspect-ratio:auto!important;max-height:none!important;padding-top:62px;background:#08080A!important}.hero .hm,.hero .csv{position:relative!important;display:block;inset:auto!important;width:100%!important;height:auto!important;aspect-ratio:16/9}.hero .hg{display:none}.ttl{position:static!important;padding:26px 20px 6px}.ttl h1{margin-top:12px!important}.rcap{position:static!important;padding:18px 20px 0}.rbt{position:static!important;padding:14px 20px 6px}}
+</style>
+</helmet>
+<div style="background:#08080A;color:#E8E9EC;font-family:'Inter Tight',sans-serif;-webkit-font-smoothing:antialiased;min-height:100vh">
+<div class="bar" style="position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:18px 40px;background:linear-gradient(180deg,rgba(8,8,10,.75),rgba(8,8,10,0))">
+<a class="pill" href="Main.dc.html">← All work</a><span class="mono" style="color:#6E7078">01 / 10</span><a class="pill" href="Case-AMG.dc.html" aria-label="Next project">→</a>
+</div>
+<section class="hero" style="position:relative;width:100%;aspect-ratio:16/9;max-height:100vh;overflow:hidden;background:#000000">
+<video class="csv" src="{{reelSrc}}" muted="muted" autoplay="autoplay" loop="loop" playsinline="playsinline" preload="auto" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video>
+<sc-if value="{{cover}}" hint-placeholder-val="{{ true }}">
+<img src="assets/fcee29ff7f82c8a30a70d6bf0fc9487c.webp" alt="Mohammed Bin Rashid Library building" class="hm" fetchpriority="high" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+<div class="hg" style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,8,10,.1) 45%,rgba(8,8,10,.85))"></div>
+<div class="ttl" style="position:absolute;left:40px;right:40px;bottom:56px"><div class="mono" style="color:#D7FF5A">Interior graphics · Large-format print</div><h1 style="margin:18px 0 0;font-weight:300;font-size:112px;line-height:.92;letter-spacing:-0.05em;color:#FFFFFF">Mohammed Bin Rashid Library</h1></div>
+</sc-if>
+<sc-if value="{{stalled}}" hint-placeholder-val="{{ false }}">
+<div class="rbt" style="position:absolute;right:40px;bottom:40px;display:flex;gap:10px"><button type="button" class="pill" onClick="{{replay}}">Play reel</button></div>
+</sc-if>
+<sc-if value="{{playing}}" hint-placeholder-val="{{ false }}">
+<div class="mono rcap" style="position:absolute;left:40px;bottom:50px;color:#A6A8AF">Mohammed Bin Rashid Library — Entry &amp; exit portals</div>
+<div class="rbt" style="position:absolute;right:40px;bottom:40px;display:flex;gap:10px"><button type="button" class="pill" onClick="{{replay}}">Replay</button></div>
+</sc-if>
+</section>
+<section class="brief" style="max-width:1320px;margin:0 auto;padding:140px 40px 120px;display:grid;grid-template-columns:7fr 5fr;gap:80px">
+<p class="lead" style="margin:0;font-weight:300;font-size:34px;line-height:1.3;color:#FFFFFF;letter-spacing:-0.01em">Entry and exit portals for the Mohammed Bin Rashid Library in Dubai: tunnels lined with historic photographs of Dubai that walk visitors back into the past as they enter, and bring them back to today as they leave.</p>
+<div>
+<div class="mono" style="color:#6E7078;margin-bottom:10px">Role</div><p style="font-size:17px;line-height:1.55;margin:0 0 30px">Concept · Interior graphics · Large-format print production</p>
+<div class="mono" style="color:#6E7078;margin-bottom:10px">Deliverables</div><p style="font-size:17px;line-height:1.55;margin:0 0 30px">Entry portal · Exit portal · Panel layouts and print files</p>
+<div class="mono" style="color:#6E7078;margin-bottom:10px">Tools</div>
+<div style="display:flex;gap:10px;flex-wrap:wrap"><span class="tool"><img src="assets/3055c1413dc1844ba42bf2821210e755.svg" alt="" width="28" height="28" style="width:28px;height:28px;display:block">Photoshop</span><span class="tool"><img src="assets/e99cbffd81afe529ef66400aa5980fcb.svg" alt="" width="28" height="28" style="width:28px;height:28px;display:block">Illustrator</span></div>
+</div>
+</section>
+<div class="ch" style="max-width:1320px;margin:0 auto;padding:80px 40px 28px;display:flex;flex-wrap:wrap;align-items:baseline;gap:28px;border-top:1px solid #1C1D21"><span class="mono" style="color:#D7FF5A">01</span><h2 style="margin:0;font-weight:300;font-size:48px;letter-spacing:-0.03em;color:#FFFFFF">Entry portal</h2><p style="margin:0 0 0 auto;max-width:380px;color:#A6A8AF;line-height:1.55;font-size:16px">Aerial photographs of old Dubai, split across angled panels so the city opens up as you walk in.</p></div>
+<section style="position:relative;background:#0A0B0D;padding:64px 72px;">
+<img src="assets/f702e279f34605dbdb4193adfbee80d4.webp" alt="Entry portal panels with aerial photographs of old Dubai" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#D7FF5A">01</span><span class="mono" style="color:#E8E9EC">Entry portal</span></div>
+<span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E7078">01 / 04</span>
+</section>
+<div class="ch" style="max-width:1320px;margin:0 auto;padding:80px 40px 28px;display:flex;flex-wrap:wrap;align-items:baseline;gap:28px;border-top:1px solid #1C1D21"><span class="mono" style="color:#D7FF5A">02</span><h2 style="margin:0;font-weight:300;font-size:48px;letter-spacing:-0.03em;color:#FFFFFF">Exit portal</h2><p style="margin:0 0 0 auto;max-width:380px;color:#A6A8AF;line-height:1.55;font-size:16px">The creek, the dhows and the old forts: a last look at the city before you step back outside.</p></div>
+<section style="position:relative;background:#0A0B0D;padding:64px 72px;">
+<img src="assets/446db85644d95cf1b55b1589e1e61f84.webp" alt="Exit portal panels with photographs of Dubai Creek and dhows" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#D7FF5A">02</span><span class="mono" style="color:#E8E9EC">Exit portal</span></div>
+<span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E7078">02 / 04</span>
+</section>
+<div class="ch" style="max-width:1320px;margin:0 auto;padding:80px 40px 28px;display:flex;flex-wrap:wrap;align-items:baseline;gap:28px;border-top:1px solid #1C1D21"><span class="mono" style="color:#D7FF5A">03</span><h2 style="margin:0;font-weight:300;font-size:48px;letter-spacing:-0.03em;color:#FFFFFF">Production</h2><p style="margin:0 0 0 auto;max-width:380px;color:#A6A8AF;line-height:1.55;font-size:16px">Every panel measured and laid out for large-format print, so each photograph lands on its exact surface.</p></div>
+<section style="position:relative;background:#0A0B0D;padding:64px 72px;">
+<img src="assets/f4a1b3ebeff708dd9064c40ff90e5c3e.webp" alt="Panel size layout for the entry and exit portals" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#D7FF5A">03</span><span class="mono" style="color:#E8E9EC">Panel layout</span></div>
+<span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E7078">03 / 04</span>
+</section>
+<div class="ch" style="max-width:1320px;margin:0 auto;padding:80px 40px 28px;display:flex;flex-wrap:wrap;align-items:baseline;gap:28px;border-top:1px solid #1C1D21"><span class="mono" style="color:#D7FF5A">04</span><h2 style="margin:0;font-weight:300;font-size:48px;letter-spacing:-0.03em;color:#FFFFFF">Recognised</h2><p style="margin:0 0 0 auto;max-width:380px;color:#A6A8AF;line-height:1.55;font-size:16px">His Highness Sheikh Mohammed bin Rashid Al Maktoum walks through the entry portal.</p></div>
+<section style="position:relative;background:#05080A;">
+<img src="assets/1a7aba0fc53f7dc5accd988bee083c74.jpg" alt="His Highness Sheikh Mohammed bin Rashid Al Maktoum walking through the entry portal" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#D7FF5A">04</span><span class="mono" style="color:#E8E9EC">His Highness Sheikh Mohammed bin Rashid Al Maktoum</span></div>
+<span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E7078">04 / 04</span>
+</section>
+<a class="nx" href="Case-AMG.dc.html" style="display:block;max-width:1320px;margin:140px auto 0;padding:56px 40px 140px;border-top:1px solid #1C1D21"><div class="mono" style="color:#6E7078">Next project →</div><div class="t" style="font-weight:300;font-size:88px;letter-spacing:-0.045em;line-height:1;color:#FFFFFF;margin-top:22px">Auto Millennium Group</div></a>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 1440, "height": 7600}}'>
+class Component extends DCLogic {
+constructor(p) { super(p); var sm = false; try { sm = Math.min(window.screen.width, window.screen.height) < 600; } catch (e) {} this.src = sm ? 'assets/e58d15212d6526f0f06bbb481664592d.mp4' : 'assets/76422731d32125158a3f163b9e900665.mp4'; this.state = { playing: false, stalled: false }; }
+componentDidMount() { this.onR = () => this.check(); window.addEventListener('resize', this.onR); document.addEventListener('visibilitychange', this.onR); this.bind(); }
+componentWillUnmount() { clearInterval(this.bi); clearTimeout(this.ts); window.removeEventListener('resize', this.onR); document.removeEventListener('visibilitychange', this.onR); }
+vid() { try { return document.querySelector('video.csv'); } catch (e) { return null; } }
+bind() {
+  var n = 0;
+  this.bi = setInterval(() => {
+    var v = this.vid();
+    if (!v) { if (++n < 80) return; clearInterval(this.bi); return; }
+    clearInterval(this.bi);
+    var go = () => { clearTimeout(this.ts); if (!this.state.playing) this.setState({ playing: true, stalled: false }); };
+    v.addEventListener('playing', go);
+    if (!v.paused && v.readyState >= 3) go();
+    this.go = go;
+    this.tryPlay();
+    this.ts = setTimeout(() => { if (!this.state.playing) this.setState({ stalled: true }); }, 5000);
+  }, 100);
+}
+tryPlay() { try { var v = this.vid(); if (v) { v.muted = true; var r = v.play(); if (r && r.catch) r.catch(function () {}); } } catch (e) {} }
+check() {
+  var shown = window.innerWidth > 0 && window.innerHeight > 0 && document.visibilityState !== 'hidden';
+  if (shown) { this.tryPlay(); } else { try { var v = this.vid(); if (v) v.pause(); } catch (e) {} }
+}
+renderVals() {
+  return { reelSrc: this.src, playing: this.state.playing, cover: !this.state.playing, stalled: !this.state.playing && this.state.stalled,
+    replay: () => { try { var v = this.vid(); if (v) v.currentTime = 0; } catch (e) {} this.tryPlay(); } };
+}
+}
+</script>
+</body>
+</html>

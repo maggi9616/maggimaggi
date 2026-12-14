@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Expo 2020 Dubai — Maggi Joseph</title>
+<script src="vendor/react.production.min.js"></script><script src="vendor/react-dom.production.min.js"></script><script src="runtime.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500&amp;family=JetBrains+Mono:wght@400&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#08080A}
+a{color:#E8E9EC;text-decoration:none}a:hover{color:#FFFFFF}
+.mono{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+.pill{display:inline-flex;align-items:center;min-height:44px;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:0 18px;background:rgba(8,8,10,.35);color:#FFFFFF;cursor:pointer;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+.tool{display:inline-flex;align-items:center;gap:10px;border:1px solid #2A2C31;border-radius:999px;padding:6px 16px 6px 7px;font-size:15px;color:#E8E9EC}
+.nx .t{transition:padding .5s}.nx:hover .t{padding-left:18px}
+@media(max-width:900px){.brief{grid-template-columns:minmax(0,1fr)!important;gap:48px!important;padding:90px 20px 80px!important}.lead{font-size:26px!important}.ch{padding:64px 20px 20px!important}.ch h2{font-size:32px!important}.ch p{margin:0!important}.duo{grid-template-columns:minmax(0,1fr)!important;padding:12px 20px!important}.bar{padding:14px 18px!important}.ttl{left:20px!important;right:20px!important;bottom:40px!important}.ttl h1{font-size:clamp(40px,11vw,96px)!important}.nx .t{font-size:clamp(36px,10vw,88px)!important}.nx{padding:44px 20px 100px!important;margin-top:90px!important}}
+@media(max-width:600px){.hero{aspect-ratio:auto!important;max-height:none!important;padding-top:62px;background:#08080A!important}.hero .hm,.hero .csv{position:relative!important;display:block;inset:auto!important;width:100%!important;height:auto!important;aspect-ratio:16/9}.hero .hg{display:none}.ttl{position:static!important;padding:26px 20px 6px}.ttl h1{margin-top:12px!important}.rcap{position:static!important;padding:18px 20px 0}.rbt{position:static!important;padding:14px 20px 6px}}
+</style>
+</helmet>
+<div style="background:#08080A;color:#E8E9EC;font-family:'Inter Tight',sans-serif;-webkit-font-smoothing:antialiased;min-height:100vh">
+<div class="bar" style="position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:18px 40px;background:linear-gradient(180deg,rgba(8,8,10,.75),rgba(8,8,10,0))">
+<a class="pill" href="Main.dc.html">← All work</a><span class="mono" style="color:#6E7078">09 / 10</span><a class="pill" href="Case-Meraki.dc.html" aria-label="Next project">→</a>
+</div>
+<section class="hero" style="position:relative;width:100%;aspect-ratio:16/9;max-height:100vh;overflow:hidden;background:#000000">
+<video class="csv" src="{{reelSrc}}" muted="muted" autoplay="autoplay" loop="loop" playsinline="playsinline" preload="auto" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video>
+<sc-if value="{{cover}}" hint-placeholder-val="{{ true }}">
+<img src="assets/a5b2aa7a777ef2c49807bb03635a5193.jpg" alt="Expo 2020 playbook cover" class="hm" fetchpriority="high" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+<div class="hg" style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,8,10,.1) 45%,rgba(8,8,10,.85))"></div>
+<div class="ttl" style="position:absolute;left:40px;right:40px;bottom:56px"><div class="mono" style="color:#D7FF5A">Illustration · Merchandise · Brand applications</div><h1 style="margin:18px 0 0;font-weight:300;font-size:112px;line-height:.92;letter-spacing:-0.05em;color:#FFFFFF">Expo 2020 Dubai</h1></div>
+</sc-if>
+<sc-if value="{{stalled}}" hint-placeholder-val="{{ false }}">
+<div class="rbt" style="position:absolute;right:40px;bottom:40px;display:flex;gap:10px"><button type="button" class="pill" onClick="{{replay}}">Play reel</button></div>
+</sc-if>
+<sc-if value="{{playing}}" hint-placeholder-val="{{ false }}">
+<div class="mono rcap" style="position:absolute;left:40px;bottom:50px;color:#A6A8AF">Expo 2020 Dubai — Brand applications</div>
+<div class="rbt" style="position:absolute;right:40px;bottom:40px;display:flex;gap:10px"><button type="button" class="pill" onClick="{{replay}}">Replay</button></div>
+</sc-if>
+</section>
+<section class="brief" style="max-width:1320px;margin:0 auto;padding:140px 40px 120px;display:grid;grid-template-columns:7fr 5fr;gap:80px">
+<p class="lead" style="margin:0;font-weight:300;font-size:34px;line-height:1.3;color:#FFFFFF;letter-spacing:-0.01em">A welcome kit for Expo 2020 Dubai: one crowd illustration of every culture, wrapped around hoodies, tees, bottles and a children’s playbook, all in Expo yellow.</p>
+<div>
+<div class="mono" style="color:#6E7078;margin-bottom:10px">Role</div><p style="font-size:17px;line-height:1.55;margin:0 0 30px">Illustration · Merchandise design · Print</p>
+<div class="mono" style="color:#6E7078;margin-bottom:10px">Deliverables</div><p style="font-size:17px;line-height:1.55;margin:0 0 30px">Crowd illustration · Hoodies &amp; tees · Insulated bottle · Playbook</p>
+<div class="mono" style="color:#6E7078;margin-bottom:10px">Tools</div>
+<div style="display:flex;gap:10px;flex-wrap:wrap"><span class="tool"><img src="assets/e99cbffd81afe529ef66400aa5980fcb.svg" alt="" width="28" height="28" style="width:28px;height:28px;display:block">Illustrator</span><span class="tool"><img src="assets/3055c1413dc1844ba42bf2821210e755.svg" alt="" width="28" height="28" style="width:28px;height:28px;display:block">Photoshop</span><span class="tool"><img src="assets/2da40ea8f3af50e350e2ef752dd204e6.svg" alt="" width="28" height="28" style="width:28px;height:28px;display:block">InDesign</span></div>
+</div>
+</section>
+<div class="ch" style="max-width:1320px;margin:0 auto;padding:80px 40px 28px;display:flex;flex-wrap:wrap;align-items:baseline;gap:28px;border-top:1px solid #1C1D21"><span class="mono" style="color:#D7FF5A">01</span><h2 style="margin:0;font-weight:300;font-size:48px;letter-spacing:-0.03em;color:#FFFFFF">Identity</h2><p style="margin:0 0 0 auto;max-width:380px;color:#A6A8AF;line-height:1.55;font-size:16px">The Expo emblem and lockup on Expo yellow, a five-colour palette pulled from the crowd, and Arabic and Latin type.</p></div>
+<section style="position:relative;background:#05080A;">
+<img src="assets/f4012f7584764ebbd42316af20a8aac0.jpg" alt="Expo 2020 logo on Expo yellow" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#D7FF5A">01</span><span class="mono" style="color:#E8E9EC">Primary logo</span></div>
+<span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E7078">01 / 10</span>
+</section>
+<section style="position:relative;background:#05080A;">
+<img src="assets/697b911d861aea8a9d9789933b900fae.jpg" alt="Colour palette" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#D7FF5A">01</span><span class="mono" style="color:#E8E9EC">Colour</span></div>
+<span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E7078">02 / 10</span>
+</section>
+<section style="position:relative;background:#05080A;">
+<img src="assets/30fdc1ff4386ff0895af94e6300867b5.jpg" alt="Arabic and Latin typography" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#D7FF5A">01</span><span class="mono" style="color:#E8E9EC">Typography</span></div>
+<span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E7078">03 / 10</span>
+</section>
+<section style="position:relative;background:#05080A;">
+<img src="assets/1a834541ae447163f5992965ee4643fa.jpg" alt="Type scale" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#D7FF5A">01</span><span class="mono" style="color:#E8E9EC">Type scale</span></div>
+<span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E7078">04 / 10</span>
+</section>
+<div class="ch" style="max-width:1320px;margin:0 auto;padding:80px 40px 28px;display:flex;flex-wrap:wrap;align-items:baseline;gap:28px;border-top:1px solid #1C1D21"><span class="mono" style="color:#D7FF5A">02</span><h2 style="margin:0;font-weight:300;font-size:48px;letter-spacing:-0.03em;color:#FFFFFF">Illustration</h2><p style="margin:0 0 0 auto;max-width:380px;color:#A6A8AF;line-height:1.55;font-size:16px">One crowd, every culture: each figure drawn with the pen tool, then wrapped around every piece.</p></div>
+<section style="position:relative;background:#FFD600;">
+<img src="assets/568033434a41c8b170415f977358f172.jpg" alt="The Expo crowd illustration" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#5A7A00">02</span><span class="mono" style="color:#333333">Crowd illustration</span></div>
+<span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E6E6E">05 / 10</span>
+</section>
+<section style="position:relative;background:#05080A;">
+<img src="assets/4aeb8ff7ee5881571b788e801b9dbb5c.jpg" alt="Drawing a figure in Illustrator" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#D7FF5A">02</span><span class="mono" style="color:#E8E9EC">Pen tool</span></div>
+<span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E7078">06 / 10</span>
+</section>
+<div class="ch" style="max-width:1320px;margin:0 auto;padding:80px 40px 28px;display:flex;flex-wrap:wrap;align-items:baseline;gap:28px;border-top:1px solid #1C1D21"><span class="mono" style="color:#D7FF5A">03</span><h2 style="margin:0;font-weight:300;font-size:48px;letter-spacing:-0.03em;color:#FFFFFF">Merchandise</h2><p style="margin:0 0 0 auto;max-width:380px;color:#A6A8AF;line-height:1.55;font-size:16px">Hoodies, tees and an insulated bottle, laid out flat for print and shot in the city.</p></div>
+<section style="position:relative;background:#05080A;">
+<img src="assets/4e0608f32b7a6d9ffee54eae2234f18c.jpg" alt="Tee print layout with measurements" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#D7FF5A">03</span><span class="mono" style="color:#E8E9EC">Print layout</span></div>
+<span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E7078">07 / 10</span>
+</section>
+<section style="position:relative;background:#05080A;">
+<img src="assets/5f47070d59e307a3eb912a88f2b22a54.jpg" alt="Two people in Expo hoodies on an escalator" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#D7FF5A">03</span><span class="mono" style="color:#E8E9EC">Hoodies</span></div>
+<span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E7078">08 / 10</span>
+</section>
+<div class="duo" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:16px 40px;max-width:1600px;margin:0 auto">
+<figure style="margin:0"><div style="background:#0E0F12;border-radius:4px;overflow:hidden;aspect-ratio:4/5"><img src="assets/e868ccb0b5c0c2abee765bb121ea1cbc.jpg" alt="Wet yellow Expo insulated bottles" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div><figcaption class="mono" style="padding:14px 2px 0;color:#6E7078">Insulated bottle</figcaption></figure>
+<figure style="margin:0"><div style="background:#0E0F12;border-radius:4px;overflow:hidden;aspect-ratio:4/5"><img src="assets/b683e2d443a60ea27171118a80a6172a.jpg" alt="Woman in the Expo long-sleeve tee" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"></div><figcaption class="mono" style="padding:14px 2px 0;color:#6E7078">Long-sleeve tee</figcaption></figure>
+</div>
+<div class="ch" style="max-width:1320px;margin:0 auto;padding:80px 40px 28px;display:flex;flex-wrap:wrap;align-items:baseline;gap:28px;border-top:1px solid #1C1D21"><span class="mono" style="color:#D7FF5A">04</span><h2 style="margin:0;font-weight:300;font-size:48px;letter-spacing:-0.03em;color:#FFFFFF">Playbook</h2><p style="margin:0 0 0 auto;max-width:380px;color:#A6A8AF;line-height:1.55;font-size:16px">A children’s activity book in the same yellow: mazes, dot-to-dots and the crowd on the cover.</p></div>
+<section style="position:relative;background:#05080A;">
+<img src="assets/0ce799bfc5c8d61f072bfbd9670a7a7b.jpg" alt="Expo playbook open on an activity spread" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#D7FF5A">04</span><span class="mono" style="color:#E8E9EC">Playbook</span></div>
+<span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E7078">09 / 10</span>
+</section>
+<section style="position:relative;background:#05080A;">
+<img src="assets/9e144ac93e3ee847fd84d9dcc1c0992c.jpg" alt="Expo emblem pattern" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#D7FF5A">04</span><span class="mono" style="color:#E8E9EC">Pattern</span></div>
+<span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E7078">10 / 10</span>
+</section>
+<a class="nx" href="Case-Meraki.dc.html" style="display:block;max-width:1320px;margin:140px auto 0;padding:56px 40px 140px;border-top:1px solid #1C1D21"><div class="mono" style="color:#6E7078">Next project →</div><div class="t" style="font-weight:300;font-size:88px;letter-spacing:-0.045em;line-height:1;color:#FFFFFF;margin-top:22px">Meraki</div></a>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 1440, "height": 12000}}'>
+class Component extends DCLogic {
+constructor(p) { super(p); var sm = false; try { sm = Math.min(window.screen.width, window.screen.height) < 600; } catch (e) {} this.src = sm ? 'assets/2e1e94a859ed7ad601e1a797c6e3ed83.mp4' : 'assets/800d979436bf345d87eeff157633548d.mp4'; this.state = { playing: false, stalled: false }; }
+componentDidMount() { this.onR = () => this.check(); window.addEventListener('resize', this.onR); document.addEventListener('visibilitychange', this.onR); this.bind(); }
+componentWillUnmount() { clearInterval(this.bi); clearTimeout(this.ts); window.removeEventListener('resize', this.onR); document.removeEventListener('visibilitychange', this.onR); }
+vid() { try { return document.querySelector('video.csv'); } catch (e) { return null; } }
+bind() {
+  var n = 0;
+  this.bi = setInterval(() => {
+    var v = this.vid();
+    if (!v) { if (++n < 80) return; clearInterval(this.bi); return; }
+    clearInterval(this.bi);
+    var go = () => { clearTimeout(this.ts); if (!this.state.playing) this.setState({ playing: true, stalled: false }); };
+    v.addEventListener('playing', go);
+    if (!v.paused && v.readyState >= 3) go();
+    this.go = go;
+    this.tryPlay();
+    this.ts = setTimeout(() => { if (!this.state.playing) this.setState({ stalled: true }); }, 5000);
+  }, 100);
+}
+tryPlay() { try { var v = this.vid(); if (v) { v.muted = true; var r = v.play(); if (r && r.catch) r.catch(function () {}); } } catch (e) {} }
+check() {
+  var shown = window.innerWidth > 0 && window.innerHeight > 0 && document.visibilityState !== 'hidden';
+  if (shown) { this.tryPlay(); } else { try { var v = this.vid(); if (v) v.pause(); } catch (e) {} }
+}
+renderVals() {
+  return { reelSrc: this.src, playing: this.state.playing, cover: !this.state.playing, stalled: !this.state.playing && this.state.stalled,
+    replay: () => { try { var v = this.vid(); if (v) v.currentTime = 0; } catch (e) {} this.tryPlay(); } };
+}
+}
+</script>
+</body>
+</html>
