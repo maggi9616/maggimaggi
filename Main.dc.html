@@ -398,7 +398,8 @@ startPortrait(frame) {
 
   // the welcome plays once, the first time the portrait is on screen
   var seen=false, visNow=false, helloDone=false, onHelloEnd=null;
-  function play(){ if(!helloDone) hello.play().catch(function(){ finishHello(); }); }
+  var blocked=false;
+  function play(){ if(!helloDone) hello.play().catch(function(){ if(helloDone||blocked) return; blocked=true; waitTap(function(){ if(!mouse){ if(!vid.src){ vid.src=A.loop; vid.preload='auto'; } vid.play().catch(function(){}); vid.pause(); } hello.play().catch(function(){ finishHello(); }); }); }); }
   function finishHello(){ if(helloDone) return; helloDone=true; poster.src=A.poster; onHelloEnd&&onHelloEnd(); }
   hello.src=A.welcome; hello.preload='auto';
   var onHelloPlay=null;
@@ -410,7 +411,7 @@ startPortrait(frame) {
     if(helloDone) return;
     if(vis){
       if(!seen){ seen=true;   // first time: let her fade in looking away, then she notices you
-        setTimeout(function(){ visNow&&play(); setTimeout(function(){ if(visNow&&!hello.currentTime&&!helloDone){ hello.pause(); finishHello(); } },6000); },   // very slow connection: skip it
+        setTimeout(function(){ visNow&&play(); setTimeout(function(){ if(visNow&&!hello.currentTime&&!helloDone&&!blocked){ hello.pause(); finishHello(); } },6000); },   // very slow connection: skip it
           Math.max(250,1000-performance.now()));
       } else play();
     } else hello.pause();
