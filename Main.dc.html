@@ -38,7 +38,7 @@ html{scroll-behavior:smooth}body{margin:0;background:#08080A}a{color:#E8E9EC;tex
 @keyframes up{from{opacity:0;transform:translateY(110%)}to{opacity:1;transform:none}}@keyframes fade{from{opacity:0}to{opacity:1}}@keyframes scan{0%{top:0;opacity:0}10%{opacity:.6}90%{opacity:.6}100%{top:100%;opacity:0}}@keyframes mq{to{transform:translateX(-50%)}}@keyframes pulse{50%{opacity:.25}}@keyframes rise{from{opacity:0;transform:translateY(48px)}to{opacity:1;transform:none}}
 .w{display:inline-block;overflow:hidden;vertical-align:bottom}.w>span{display:inline-block;animation:up 1.1s cubic-bezier(.2,.8,.2,1) both}
 @supports (animation-timeline:view()){.rv{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 28%}}
-.card{cursor:pointer;background:none;border:0;padding:0;text-align:left;color:inherit;font:inherit;width:100%}.card .im{overflow:hidden;border-radius:4px;position:relative;background:#111214}.card img{transition:transform 1s cubic-bezier(.2,.7,.2,1),filter 1s;display:block}.card:hover img{transform:scale(1.05);filter:brightness(.55)}.card .ov{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .5s}.card:hover .ov{opacity:1}
+.card{cursor:pointer;background:none;border:0;padding:0;text-align:left;color:inherit;font:inherit;width:100%}.card .im{overflow:hidden;border-radius:4px;position:relative;background:#111214}.card img{transition:transform 1s cubic-bezier(.2,.7,.2,1),filter 1s;display:block}.card:hover img{transform:scale(1.05);filter:brightness(.55)}.soon{position:absolute;top:14px;left:14px;z-index:2;display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;background:rgba(8,8,10,.72);border:1px solid rgba(215,255,90,.35);color:#D7FF5A!important;font-size:10px;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);pointer-events:none}.soon i{width:6px;height:6px;border-radius:50%;background:#D7FF5A;animation:pulse 2s ease-in-out infinite}.card .ov{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .5s}.card:hover .ov{opacity:1}
 .chip{background:none;border:1px solid #2A2C31;color:#A6A8AF;border-radius:999px;padding:11px 18px;cursor:pointer;min-height:44px;transition:all .3s}.chip:hover{border-color:#6E7078;color:#FFF}
 .mq{display:flex;width:max-content;animation:mq 40s linear infinite}.mq:hover{animation-play-state:paused}.row{transition:background .4s}.row:hover{background:#0F1013}
 .g5{display:flex;flex-wrap:wrap;justify-content:center;gap:1px;padding:1px}.g5>.logo{flex:0 0 calc((100% - 5px) / 6);box-shadow:0 0 0 1px #1C1D21}.logo{height:112px;background:#08080A;border:1px solid transparent;display:flex;align-items:center;justify-content:center;padding:18px 22px;box-sizing:border-box;cursor:pointer;transition:background .35s,border-color .35s}.logo:hover,.logo:focus-visible{background:#F3F3F0;outline:none}.lw{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:40px}.lw img{position:absolute;max-width:100%;max-height:32px;object-fit:contain;transition:opacity .45s,transform .6s cubic-bezier(.2,.7,.2,1)}.lw .m{opacity:.7}.lw .c{opacity:0;transform:scale(.96)}.logo:hover .m,.logo:focus-visible .m{opacity:0}.logo:hover .c,.logo:focus-visible .c{opacity:1;transform:scale(1.06)}
@@ -177,8 +177,8 @@ header a[href="#top"]{font-size:10px}
 <span class="mono" style="color:#6E7078">{{p.n}}</span>
 <div><div style="font-family:'Inter Tight',sans-serif;font-size:21px;letter-spacing:-0.015em;color:#FFF">{{p.title}}</div><div class="mono" style="color:#7E8088;margin-top:8px">{{p.tags}}</div></div>
 </div>
-</a></sc-if><sc-if value="{{p.noCs}}" hint-placeholder-val="{{ true }}"><button type="button" class="card rv" onClick="{{p.open}}" aria-label="Open {{p.title}}">
-<div class="im"><img loading="lazy" decoding="async" src="{{p.img}}" alt="{{p.title}}" style="width:100%;aspect-ratio:808/632;object-fit:cover"><div class="ov"><span class="mono" style="color:#FFF;border:1px solid #FFF;border-radius:999px;padding:12px 20px">Open ↗</span></div></div>
+</a></sc-if><sc-if value="{{p.noCs}}" hint-placeholder-val="{{ true }}"><button type="button" class="card rv" onClick="{{p.open}}" aria-label="Open {{p.title}} (case study coming soon)">
+<div class="im"><span class="soon mono"><i></i>Case study · Coming soon</span><img loading="lazy" decoding="async" src="{{p.img}}" alt="{{p.title}}" style="width:100%;aspect-ratio:808/632;object-fit:cover"><div class="ov"><span class="mono" style="color:#FFF;border:1px solid #FFF;border-radius:999px;padding:12px 20px">Preview ↗</span></div></div>
 <div style="display:flex;gap:14px;align-items:baseline;border-top:1px solid #1C1D21;padding-top:16px;margin-top:18px">
 <span class="mono" style="color:#6E7078">{{p.n}}</span>
 <div><div style="font-family:'Inter Tight',sans-serif;font-size:21px;letter-spacing:-0.015em;color:#FFF">{{p.title}}</div><div class="mono" style="color:#7E8088;margin-top:8px">{{p.tags}}</div></div>
@@ -379,8 +379,10 @@ header a[href="#top"]{font-size:10px}
 <div style="flex:2;min-width:0">
 <div class="mono" style="color:#7E8088">{{lb.n}} / {{count}}</div>
 <h3 class="mq19" style="margin:16px 0 12px;font-family:'Inter Tight',sans-serif;font-weight:300;font-size:40px;line-height:1.05;letter-spacing:-0.02em;color:#FFF">{{lb.title}}</h3>
-<p class="mono" style="color:#A6A8AF;line-height:2;margin:0 0 32px">{{lb.tags}}</p>
-<a href="{{lb.link}}" class="mono" style="color:#FFF;border-bottom:1px solid #FFF;padding-bottom:6px">Full project on Behance ↗</a>
+<p class="mono" style="color:#A6A8AF;line-height:2;margin:0 0 24px">{{lb.tags}}</p>
+<sc-if value="{{lb.soon}}" hint-placeholder-val="{{ true }}"><div class="mono" style="display:inline-flex;align-items:center;gap:10px;color:#D7FF5A;border:1px solid rgba(215,255,90,.35);border-radius:999px;padding:10px 14px;margin:0 0 28px;line-height:1.6"><i style="width:6px;height:6px;border-radius:50%;background:#D7FF5A;flex:none;animation:pulse 2s ease-in-out infinite"></i>Full case study &amp; reel — coming soon</div></sc-if>
+<sc-if value="{{lb.hasCs}}" hint-placeholder-val="{{ false }}"><a href="{{lb.cs}}" class="mono" style="display:inline-block;color:#08080A;background:#D7FF5A;border-radius:999px;padding:12px 18px;margin:0 0 28px">View case study ↗</a></sc-if>
+<div><a href="{{lb.link}}" class="mono" style="color:#FFF;border-bottom:1px solid #FFF;padding-bottom:6px">Full project on Behance ↗</a></div>
 <div style="display:flex;gap:10px;margin-top:48px">
 <button type="button" class="btn" aria-label="Previous project" onClick="{{prev}}">←</button>
 <button type="button" class="btn" aria-label="Next project" onClick="{{next}}">→</button>
@@ -702,7 +704,7 @@ g: g, gStart: gStart, gTap: gTap, onPName: onPName, onPMail: onPMail, gClaim: gC
 accent: this.props.accent ?? '#D7FF5A', time: time, pfRef: this.pfRef || (this.pfRef = (el) => { if (el && !this.pfOn) { this.pfOn = true; this.startPortrait(el); } }), count: String(P.length).padStart(2, '0'),
 shown: shown, filters: filters, brands: brands, br: br, holdOn: () => this.setState({ hold: true }), holdOff: () => this.setState({ hold: false }), barKey: bi, brandCount: String(L.length).padStart(2, '0'), caps: C.concat(C), jobs: J,
 hero0: () => this.setState({ lb: 0 }), hero1: () => this.setState({ lb: 1 }), hero2: () => this.setState({ lb: 8 }),
-lb: cur ? { on: true, title: cur.title, tags: cur.tags, img: cur.img, link: cur.link, n: cur.n } : { on: false },
+lb: cur ? { on: true, title: cur.title, tags: cur.tags, img: cur.img, link: cur.link, n: cur.n, soon: !cur.cs, cs: cur.cs || '', hasCs: !!cur.cs } : { on: false },
 close: () => this.setState({ lb: -1 }),
 next: () => this.setState({ lb: (k + 1) % P.length }),
 prev: () => this.setState({ lb: (k - 1 + P.length) % P.length }),
