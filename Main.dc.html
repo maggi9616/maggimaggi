@@ -399,9 +399,9 @@ startPortrait(frame) {
   // the welcome plays once, the first time the portrait is on screen
   var seen=false, visNow=false, helloDone=false, onHelloEnd=null;
   var blocked=false;
-  function play(){ if(!helloDone) hello.play().catch(function(){ if(helloDone||blocked) return; blocked=true; waitTap(function(){ if(!mouse){ if(!vid.src){ vid.src=A.loop; vid.preload='auto'; } vid.play().catch(function(){}); vid.pause(); } hello.play().catch(function(){ finishHello(); }); }); }); }
+  function play(){ if(!helloDone) hello.play().catch(function(){ if(helloDone||blocked) return; blocked=true; waitTap(function(){ if(!mouse){ if(!vid.__s){ vid.__s=1; vsrc(vid,A.loop); } vid.play().catch(function(){}); vid.pause(); vid.play().catch(function(){}); vid.pause(); } hello.play().catch(function(){ finishHello(); }); }); }); }
   function finishHello(){ if(helloDone) return; helloDone=true; poster.src=A.poster; onHelloEnd&&onHelloEnd(); }
-  hello.src=A.welcome; hello.preload='auto';
+  function vsrc(v,url){ v.preload='auto'; var done=false;   var set=function(u){ if(done) return; done=true; v.src=u; if(v.__want){ var p=v.play(); if(p&&p.catch) p.catch(function(){ hideHello(); waitTap(function(){ v.play().catch(function(){}); }); }); } };   fetch(url,{cache:'force-cache'}).then(function(r){ if(!r.ok) throw 0; return r.blob(); }).then(function(b){ set(URL.createObjectURL(b.type==='video/mp4'?b:new Blob([b],{type:'video/mp4'}))); }).catch(function(){ set(url); });   setTimeout(function(){ set(url); },9000); }  hello.src=A.welcome; hello.preload='auto';
   var onHelloPlay=null;
   hello.addEventListener('playing',function(){ hello.classList.add('on'); onHelloPlay&&onHelloPlay(); },{once:true});
   hello.addEventListener('ended',function(){ finishHello(); });
@@ -422,11 +422,11 @@ startPortrait(frame) {
   function waitTap(fn){ var ev=['touchend','click','keydown'], go=function(){ ev.forEach(function(e){ document.removeEventListener(e,go,true); }); fn(); }; ev.forEach(function(e){ document.addEventListener(e,go,true); }); }
   function loopMode(){
     // phones (and older browsers): the loop gets ready during the welcome and takes over the moment it ends
-    var prep=function(){ if(!vid.src){ vid.src=A.loop; vid.preload='auto'; vid.load(); } };
+    var prep=function(){ if(!vid.__s){ vid.__s=1; vsrc(vid,A.loop); } };
     onHelloPlay=prep;
     vid.addEventListener('playing',function(){ vid.classList.add('on'); if(helloDone) hideHello(); },{once:true});
     onHelloEnd=function(){ prep();
-      new IntersectionObserver(function(en){ en[0].isIntersecting?vid.play().catch(function(){ hideHello(); waitTap(function(){ vid.play().catch(function(){}); }); }):vid.pause(); }).observe(frame); };
+      new IntersectionObserver(function(en){ en[0].isIntersecting?(vid.getAttribute('src')?vid.play():(vid.__want=1,Promise.resolve())).catch(function(){ hideHello(); waitTap(function(){ vid.play().catch(function(){}); }); }):vid.pause(); }).observe(frame); };
     if(hello.currentTime>0) prep();
     if(helloDone) onHelloEnd();
   }
