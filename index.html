@@ -392,8 +392,8 @@ startPortrait(frame) {
   var cv=frame.querySelector('.hx-face'), vid=frame.querySelector('.hx-loop'), hello=frame.querySelector('.hx-hello');
   vid.muted=true; vid.playsInline=true; hello.muted=true; hello.playsInline=true;
   var conn=navigator.connection||{};
-  var mouse=matchMedia('(hover: hover) and (pointer: fine)').matches;
-  var still=matchMedia('(prefers-reduced-motion: reduce)').matches||conn.saveData;
+  var mouse=matchMedia('(hover: hover) and (pointer: fine)').matches; if(!mouse){ A.welcome='assets/6e1a84441645365d9c78db55b31c589e_m.mp4'; A.loop='assets/a7475c2bb423eac05fd950ea7127840b_m.mp4'; }
+  var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
   if(still){ poster.src=A.poster; return; }
 
   // the welcome plays once, the first time the portrait is on screen

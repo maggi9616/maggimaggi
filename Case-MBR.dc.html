@@ -79,7 +79,7 @@ a{color:#E8E9EC;text-decoration:none}a:hover{color:#FFFFFF}
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 1440, "height": 7600}}'>
 class Component extends DCLogic {
-constructor(p) { super(p); var sm = false; try { sm = Math.min(window.screen.width, window.screen.height) < 600; } catch (e) {} this.src = sm ? 'assets/e58d15212d6526f0f06bbb481664592d.mp4' : 'assets/76422731d32125158a3f163b9e900665.mp4'; this.state = { playing: false, stalled: false }; }
+constructor(p) { super(p); var sm = false; try { sm = Math.min(window.screen.width, window.screen.height) < 600; } catch (e) {} this.src = sm ? 'assets/e58d15212d6526f0f06bbb481664592d_m.mp4' : 'assets/76422731d32125158a3f163b9e900665.mp4'; this.state = { playing: false, stalled: false }; }
 componentDidMount() { this.onR = () => this.check(); window.addEventListener('resize', this.onR); document.addEventListener('visibilitychange', this.onR); this.bind(); }
 componentWillUnmount() { clearInterval(this.bi); clearTimeout(this.ts); window.removeEventListener('resize', this.onR); document.removeEventListener('visibilitychange', this.onR); }
 vid() { try { return document.querySelector('video.csv'); } catch (e) { return null; } }
@@ -162,6 +162,9 @@ renderVals() {
     }
   }
   document.addEventListener('click',function(e){ var t=e.target; if(t&&t.matches&&t.matches('.hero video.csv')) open(); });
+  // phones that block autoplay (Low Data / Low Power Mode): the first touch starts the reel
+  var kick=function(){ ['touchend','click'].forEach(function(e){ document.removeEventListener(e,kick,true); }); var v=heroVid(); if(v&&v.paused){ v.muted=true; var r=v.play(); if(r&&r.catch) r.catch(function(){}); } };
+  ['touchend','click'].forEach(function(e){ document.addEventListener(e,kick,true); });
   setInterval(ensure,800); document.addEventListener('DOMContentLoaded',ensure); ensure();
 })();
 </script>
