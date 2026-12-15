@@ -396,12 +396,12 @@ startPortrait(frame) {
   var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
   if(still){ poster.src=A.poster; return; }
   A.ohhi='assets/hero-ohhi.webp'; A.blink='assets/hero-blink.webp';
-  if(!mouse){ poster.src=A.ohhi; setTimeout(function(){ try{ poster.src=A.blink; }catch(e){} }, 3100); return; }
+  var webpFallback=function(){ poster.src=A.ohhi; setTimeout(function(){ try{ poster.src=A.blink; }catch(e){} }, 3100); };
 
   // the welcome plays once, the first time the portrait is on screen
   var seen=false, visNow=false, helloDone=false, onHelloEnd=null;
   var blocked=false;
-  function play(){ if(!helloDone) hello.play().catch(function(){ if(helloDone||blocked) return; blocked=true; waitTap(function(){ if(!mouse){ if(!vid.__s){ vid.__s=1; vsrc(vid,A.loop); } vid.play().catch(function(){}); vid.pause(); vid.play().catch(function(){}); vid.pause(); } hello.play().catch(function(){ finishHello(); }); }); }); }
+  function play(){ if(!helloDone) hello.play().catch(function(){ if(helloDone||blocked) return; blocked=true; if(!mouse){ webpFallback(); return; } waitTap(function(){ if(!mouse){ if(!vid.__s){ vid.__s=1; vsrc(vid,A.loop); } vid.play().catch(function(){}); vid.pause(); vid.play().catch(function(){}); vid.pause(); } hello.play().catch(function(){ finishHello(); }); }); }); }
   function finishHello(){ if(helloDone) return; helloDone=true; poster.src=A.poster; onHelloEnd&&onHelloEnd(); }
   function vsrc(v,url){ v.preload='auto'; var done=false;   var set=function(u){ if(done) return; done=true; v.src=u; if(v.__want){ var p=v.play(); if(p&&p.catch) p.catch(function(){ hideHello(); waitTap(function(){ v.play().catch(function(){}); }); }); } };   fetch(url,{cache:'force-cache'}).then(function(r){ if(!r.ok) throw 0; return r.blob(); }).then(function(b){ set(URL.createObjectURL(b.type==='video/mp4'?b:new Blob([b],{type:'video/mp4'}))); }).catch(function(){ set(url); });   setTimeout(function(){ set(url); },9000); }  hello.src=A.welcome; hello.preload='auto';
   var onHelloPlay=null;
