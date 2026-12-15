@@ -685,13 +685,13 @@ lb: cur ? { on: true, title: cur.title, tags: cur.tags, img: cur.img, link: cur.
 close: () => this.setState({ lb: -1 }),
 next: () => this.setState({ lb: (k + 1) % P.length }),
 prev: () => this.setState({ lb: (k - 1 + P.length) % P.length }),
-needs: ['Branding','Packaging','Exhibition','Campaign','Pitch deck','Design Masterclass','AI for Designers','Other'].map((l) => ({ label: l, on: l === this.state.need, off: l !== this.state.need, pick: () => this.setState({ need: l, sent: false }) })),
+needs: ['Branding','Packaging','Exhibition','Campaign','Pitch deck','Graphic Design Class','AI Creative Class','Other'].map((l) => ({ label: l, on: l === this.state.need, off: l !== this.state.need, pick: () => this.setState({ need: l, sent: false }) })),
 isOther: this.state.need === 'Other',
-msgHint: (this.state.need === 'Design Masterclass' || this.state.need === 'AI for Designers') ? 'Your level, 1:1 or group, and when you would like to start' : 'A few lines about your project, timeline or budget',
+msgHint: (this.state.need === 'Graphic Design Class' || this.state.need === 'AI Creative Class') ? 'Your level, 1:1 or group, and when you would like to start' : 'A few lines about your project, timeline or budget',
 form: { name: this.state.name, mail: this.state.mail, msg: this.state.msg, other: this.state.other },
 onName: (e) => this.setState({ name: e.target.value }), onMail: (e) => this.setState({ mail: e.target.value }), onMsg: (e) => this.setState({ msg: e.target.value }), onOther: (e) => this.setState({ other: e.target.value }),
 sent: this.state.sent,
-send: (e) => { if (e && e.preventDefault) e.preventDefault(); const st = this.state; const topic = st.need === 'Other' ? (st.other || 'Other') : st.need; const course = st.need === 'Design Masterclass' || st.need === 'AI for Designers'; const body = 'Hi Maggi,\n\n' + (course ? 'I would like to join: ' : 'I need help with: ') + topic + '\n\n' + (st.msg || '') + '\n\n— ' + (st.name || '') + (st.mail ? ' (' + st.mail + ')' : ''); const url = 'mailto:maggz@duck.com?subject=' + encodeURIComponent((course ? 'Course enquiry — ' : 'Project enquiry — ') + topic) + '&body=' + encodeURIComponent(body); try { window.open(url, '_blank'); } catch (err) {} this.setState({ sent: true }); },
+send: (e) => { if (e && e.preventDefault) e.preventDefault(); const st = this.state; const topic = st.need === 'Other' ? (st.other || 'Other') : st.need; const course = st.need === 'Graphic Design Class' || st.need === 'AI Creative Class'; const body = 'Hi Maggi,\n\n' + (course ? 'I would like to join: ' : 'I need help with: ') + topic + '\n\n' + (st.msg || '') + '\n\n— ' + (st.name || '') + (st.mail ? ' (' + st.mail + ')' : ''); const url = 'mailto:maggz@duck.com?subject=' + encodeURIComponent((course ? 'Course enquiry — ' : 'Project enquiry — ') + topic) + '&body=' + encodeURIComponent(body); try { window.open(url, '_blank'); } catch (err) {} this.setState({ sent: true }); },
 copyLabel: this.state.copied ? 'Copied ✓' : 'Copy email',
 copy: () => { try { navigator.clipboard.writeText('maggz@duck.com'); } catch (e) {} this.setState({ copied: true }); clearTimeout(this.c); this.c = setTimeout(() => this.setState({ copied: false }), 2000); }
 };
