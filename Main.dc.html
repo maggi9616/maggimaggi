@@ -395,6 +395,8 @@ startPortrait(frame) {
   var mouse=matchMedia('(hover: hover) and (pointer: fine)').matches; if(!mouse){ A.welcome='assets/6e1a84441645365d9c78db55b31c589e_m.mp4'; A.loop='assets/a7475c2bb423eac05fd950ea7127840b_m.mp4'; }
   var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
   if(still){ poster.src=A.poster; return; }
+  A.ohhi='assets/hero-ohhi.webp'; A.blink='assets/hero-blink.webp';
+  if(!mouse){ poster.src=A.ohhi; setTimeout(function(){ try{ poster.src=A.blink; }catch(e){} }, 3100); return; }
 
   // the welcome plays once, the first time the portrait is on screen
   var seen=false, visNow=false, helloDone=false, onHelloEnd=null;
