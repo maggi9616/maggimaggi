@@ -177,13 +177,13 @@ header a[href="#top"]{font-size:10px}
 <div class="g3">
 <sc-for list="{{shown}}" as="p" hint-placeholder-count="6">
 <sc-if value="{{p.hasCs}}" hint-placeholder-val="{{ false }}"><a class="card rv" href="{{p.cs}}" aria-label="Open the {{p.title}} case study" style="display:block;color:inherit;text-decoration:none">
-<div class="im"><img loading="lazy" decoding="async" src="{{p.img}}" alt="{{p.title}}" style="width:100%;aspect-ratio:808/632;object-fit:cover"><div class="ov"><span class="mono" style="color:#FFF;border:1px solid #FFF;border-radius:999px;padding:12px 20px">View case study ↗</span></div></div>
+<div class="im"><img loading="lazy" decoding="async" src="{{p.img}}" alt="{{p.title}}" style="width:100%;aspect-ratio:808/560;object-fit:cover"><div class="ov"><span class="mono" style="color:#FFF;border:1px solid #FFF;border-radius:999px;padding:12px 20px">View case study ↗</span></div></div>
 <div style="display:flex;gap:14px;align-items:baseline;border-top:1px solid #1C1D21;padding-top:16px;margin-top:18px">
 <span class="mono" style="color:#6E7078">{{p.n}}</span>
 <div><div style="font-family:'Inter Tight',sans-serif;font-size:21px;letter-spacing:-0.015em;color:#FFF">{{p.title}}</div><div class="mono" style="color:#7E8088;margin-top:8px">{{p.tags}}</div></div>
 </div>
 </a></sc-if><sc-if value="{{p.noCs}}" hint-placeholder-val="{{ true }}"><div class="card soonc rv" aria-label="{{p.title}} — case study coming soon">
-<div class="im"><span class="soon mono"><i></i>Case study · Coming soon</span><img loading="lazy" decoding="async" src="{{p.img}}" alt="{{p.title}}" style="width:100%;aspect-ratio:808/632;object-fit:cover"></div>
+<div class="im"><span class="soon mono"><i></i>Case study · Coming soon</span><img loading="lazy" decoding="async" src="{{p.img}}" alt="{{p.title}}" style="width:100%;aspect-ratio:808/560;object-fit:cover"></div>
 <div style="display:flex;gap:14px;align-items:baseline;border-top:1px solid #1C1D21;padding-top:16px;margin-top:18px">
 <span class="mono" style="color:#6E7078">{{p.n}}</span>
 <div><div style="font-family:'Inter Tight',sans-serif;font-size:21px;letter-spacing:-0.015em;color:#FFF">{{p.title}}</div><div class="mono" style="color:#7E8088;margin-top:8px">{{p.tags}}</div></div>
