@@ -41,7 +41,7 @@ a{color:#E8E9EC;text-decoration:none}a:hover{color:#FFFFFF}
 .tool{display:inline-flex;align-items:center;gap:10px;border:1px solid #2A2C31;border-radius:999px;padding:6px 16px 6px 7px;font-size:15px;color:#E8E9EC}
 .nx .t{transition:padding .5s}.nx:hover .t{padding-left:18px}
 @media(max-width:900px){.brief{grid-template-columns:minmax(0,1fr)!important;gap:48px!important;padding:90px 20px 80px!important}.lead{font-size:26px!important}.ch{padding:64px 20px 20px!important}.ch h2{font-size:32px!important}.ch p{margin:0!important}.duo{grid-template-columns:minmax(0,1fr)!important;padding:12px 20px!important}.bar{padding:14px 18px!important}.ttl{left:20px!important;right:20px!important;bottom:40px!important}.ttl h1{font-size:clamp(40px,11vw,96px)!important}.nx .t{font-size:clamp(36px,10vw,88px)!important}.nx{padding:44px 20px 100px!important;margin-top:90px!important}}
-@media(max-width:600px){.hero{aspect-ratio:auto!important;max-height:none!important;padding-top:62px;background:#08080A!important}.hero .hm,.hero .csv{position:relative!important;display:block;inset:auto!important;width:100%!important;height:auto!important;aspect-ratio:16/9}.hero .hg{display:none}.ttl{position:static!important;padding:26px 20px 6px}.ttl h1{margin-top:12px!important}.rcap{position:static!important;padding:18px 20px 0}.rbt{position:static!important;padding:14px 20px 6px}}
+@media(max-width:600px){.hero{aspect-ratio:auto!important;max-height:none!important;padding-top:62px;background:#08080A!important}.hero .hm,.hero .csv{position:relative!important;display:block;inset:auto!important;width:100%!important;height:auto!important;aspect-ratio:16/9}.hero .hg{display:none}.hero .hm{position:absolute!important;top:62px!important;left:0!important;z-index:1}.ttl{position:static!important;padding:26px 20px 6px}.ttl h1{margin-top:12px!important}.rcap{position:static!important;padding:18px 20px 0}.rbt{position:static!important;padding:14px 20px 6px}}
 </style>
 </helmet>
 <div style="background:#08080A;color:#E8E9EC;font-family:'Inter Tight',sans-serif;-webkit-font-smoothing:antialiased;min-height:100vh">
@@ -51,7 +51,7 @@ a{color:#E8E9EC;text-decoration:none}a:hover{color:#FFFFFF}
 <section class="hero" style="position:relative;width:100%;aspect-ratio:16/9;max-height:100vh;overflow:hidden;background:#000000">
 <video class="csv" data-reel="{{reelSrc}}" muted="muted" autoplay="autoplay" loop="loop" playsinline="playsinline" preload="auto" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video>
 <sc-if value="{{cover}}" hint-placeholder-val="{{ true }}">
-<img src="assets/fcee29ff7f82c8a30a70d6bf0fc9487c.webp" alt="Mohammed Bin Rashid Library building" class="hm" fetchpriority="high" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+<img src="assets/fcee29ff7f82c8a30a70d6bf0fc9487c.webp" srcset="assets/fcee29ff7f82c8a30a70d6bf0fc9487c-900.webp 900w, assets/fcee29ff7f82c8a30a70d6bf0fc9487c.webp 1920w" sizes="(max-width:600px) 100vw, 1400px" alt="Mohammed Bin Rashid Library building" class="hm" fetchpriority="high" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
 <div class="hg" style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,8,10,.1) 45%,rgba(8,8,10,.85))"></div>
 <div class="ttl" style="position:absolute;left:40px;right:40px;bottom:56px"><div class="mono" style="color:#D7FF5A">Interior graphics · Large-format print</div><h1 style="margin:18px 0 0;font-weight:300;font-size:112px;line-height:.92;letter-spacing:-0.05em;color:#FFFFFF">Mohammed Bin Rashid Library</h1></div>
 </sc-if>
@@ -74,13 +74,13 @@ a{color:#E8E9EC;text-decoration:none}a:hover{color:#FFFFFF}
 </section>
 <div class="ch" style="max-width:1320px;margin:0 auto;padding:80px 40px 28px;display:flex;flex-wrap:wrap;align-items:baseline;gap:28px;border-top:1px solid #1C1D21"><span class="mono" style="color:#D7FF5A">01</span><h2 style="margin:0;font-weight:300;font-size:48px;letter-spacing:-0.03em;color:#FFFFFF">Entry portal</h2><p style="margin:0 0 0 auto;max-width:380px;color:#A6A8AF;line-height:1.55;font-size:16px">Aerial photographs of old Dubai, split across angled panels so the city opens up as you walk in.</p></div>
 <section style="position:relative;background:#0A0B0D;padding:64px 72px;">
-<img src="assets/f702e279f34605dbdb4193adfbee80d4.webp" alt="Entry portal panels with aerial photographs of old Dubai" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<img src="assets/f702e279f34605dbdb4193adfbee80d4.webp" srcset="assets/f702e279f34605dbdb4193adfbee80d4-900.webp 900w, assets/f702e279f34605dbdb4193adfbee80d4.webp 1920w" sizes="(max-width:600px) 100vw, 1400px" alt="Entry portal panels with aerial photographs of old Dubai" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
 <div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#D7FF5A">01</span><span class="mono" style="color:#E8E9EC">Entry portal</span></div>
 <span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E7078">01 / 04</span>
 </section>
 <div class="ch" style="max-width:1320px;margin:0 auto;padding:80px 40px 28px;display:flex;flex-wrap:wrap;align-items:baseline;gap:28px;border-top:1px solid #1C1D21"><span class="mono" style="color:#D7FF5A">02</span><h2 style="margin:0;font-weight:300;font-size:48px;letter-spacing:-0.03em;color:#FFFFFF">Exit portal</h2><p style="margin:0 0 0 auto;max-width:380px;color:#A6A8AF;line-height:1.55;font-size:16px">The creek, the dhows and the old forts: a last look at the city before you step back outside.</p></div>
 <section style="position:relative;background:#0A0B0D;padding:64px 72px;">
-<img src="assets/446db85644d95cf1b55b1589e1e61f84.webp" alt="Exit portal panels with photographs of Dubai Creek and dhows" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<img src="assets/446db85644d95cf1b55b1589e1e61f84.webp" srcset="assets/446db85644d95cf1b55b1589e1e61f84-900.webp 900w, assets/446db85644d95cf1b55b1589e1e61f84.webp 1920w" sizes="(max-width:600px) 100vw, 1400px" alt="Exit portal panels with photographs of Dubai Creek and dhows" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
 <div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#D7FF5A">02</span><span class="mono" style="color:#E8E9EC">Exit portal</span></div>
 <span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E7078">02 / 04</span>
 </section>
@@ -92,7 +92,7 @@ a{color:#E8E9EC;text-decoration:none}a:hover{color:#FFFFFF}
 </section>
 <div class="ch" style="max-width:1320px;margin:0 auto;padding:80px 40px 28px;display:flex;flex-wrap:wrap;align-items:baseline;gap:28px;border-top:1px solid #1C1D21"><span class="mono" style="color:#D7FF5A">04</span><h2 style="margin:0;font-weight:300;font-size:48px;letter-spacing:-0.03em;color:#FFFFFF">Recognised</h2><p style="margin:0 0 0 auto;max-width:380px;color:#A6A8AF;line-height:1.55;font-size:16px">His Highness Sheikh Mohammed bin Rashid Al Maktoum walks through the entry portal.</p></div>
 <section style="position:relative;background:#05080A;">
-<img src="assets/1a7aba0fc53f7dc5accd988bee083c74.jpg" alt="His Highness Sheikh Mohammed bin Rashid Al Maktoum walking through the entry portal" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
+<img src="assets/1a7aba0fc53f7dc5accd988bee083c74.jpg" srcset="assets/1a7aba0fc53f7dc5accd988bee083c74-900.jpg 900w, assets/1a7aba0fc53f7dc5accd988bee083c74.jpg 3840w" sizes="(max-width:600px) 100vw, 1400px" alt="His Highness Sheikh Mohammed bin Rashid Al Maktoum walking through the entry portal" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">
 <div style="position:absolute;left:40px;bottom:28px;display:flex;gap:18px"><span class="mono" style="color:#D7FF5A">04</span><span class="mono" style="color:#E8E9EC">His Highness Sheikh Mohammed bin Rashid Al Maktoum</span></div>
 <span class="mono" style="position:absolute;right:40px;bottom:28px;color:#6E7078">04 / 04</span>
 </section>
