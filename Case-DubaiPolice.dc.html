@@ -49,7 +49,7 @@ a{color:#E8E9EC;text-decoration:none}a:hover{color:#FFFFFF}
 <a class="pill" href="Main.dc.html">← All work</a><span class="mono" style="color:#6E7078">05 / 10</span><a class="pill" href="Case-Genesis.dc.html" aria-label="Next project">→</a>
 </div>
 <section class="hero" style="position:relative;width:100%;aspect-ratio:16/9;max-height:100vh;overflow:hidden;background:#000000">
-<video class="csv" src="{{reelSrc}}" muted="muted" autoplay="autoplay" loop="loop" playsinline="playsinline" preload="auto" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video>
+<video class="csv" data-reel="{{reelSrc}}" muted="muted" autoplay="autoplay" loop="loop" playsinline="playsinline" preload="auto" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video>
 <sc-if value="{{cover}}" hint-placeholder-val="{{ true }}">
 <img src="assets/86278f082c21cd4b0acf4b095ba52973.jpg" alt="Dubai Police patrol car in white and green livery" class="hm" fetchpriority="high" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
 <div class="hg" style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,8,10,.1) 45%,rgba(8,8,10,.85))"></div>
@@ -130,7 +130,7 @@ bind() {
     this.ts = setTimeout(() => { if (!this.state.playing) this.setState({ stalled: true }); }, this.src ? 5000 : 12000);
   }, 100);
 }
-tryPlay() { try { var v = this.vid(); if (v) { v.muted = true; var r = v.play(); if (r && r.catch) r.catch(function () {}); } } catch (e) {} }
+tryPlay() { try { var v = this.vid(); if (v) { if (this.src && v.getAttribute('src') !== this.src) v.src = this.src; v.muted = true; var r = v.play(); if (r && r.catch) r.catch(function () {}); } } catch (e) {} }
 check() {
   var shown = window.innerWidth > 0 && window.innerHeight > 0 && document.visibilityState !== 'hidden';
   if (shown) { this.tryPlay(); } else { try { var v = this.vid(); if (v) v.pause(); } catch (e) {} }
