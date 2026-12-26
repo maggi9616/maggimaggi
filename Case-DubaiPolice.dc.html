@@ -113,7 +113,7 @@ a{color:#E8E9EC;text-decoration:none}a:hover{color:#FFFFFF}
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 1440, "height": 12000}}'>
 class Component extends DCLogic {
-constructor(p) { super(p); var sm = false; try { sm = Math.min(window.screen.width, window.screen.height) < 600; } catch (e) {} this.src = sm ? 'assets/eace834efebfe50d4ae85d2b34a13d33_m.mp4' : 'assets/6fc10b4bbe717f0349fc79cbf54a038b.mp4'; this.state = { playing: false, stalled: false }; if (sm) { var net = this.src, self = this, done = false; this.src = ''; var use = function (u) { if (done) return; done = true; self.src = u; self.setState({ src: u }); setTimeout(function () { self.tryPlay(); }, 60); }; fetch(net, { cache: 'force-cache', priority: 'high' }).then(function (r) { if (!r.ok) throw 0; return r.blob(); }).then(function (b) { use(URL.createObjectURL(b.type === 'video/mp4' ? b : new Blob([b], { type: 'video/mp4' }))); }).catch(function () { use(net); }); setTimeout(function () { use(net); }, 12000); } }
+constructor(p) { super(p); var sm = false; try { sm = Math.min(window.screen.width, window.screen.height) < 600; } catch (e) {} this.src = sm ? 'assets/9b8a55432522e6b8f300e654aa1060df_m.mp4' : 'assets/e50e92f264e5c253215adcc7a9e8fe8e.mp4'; this.state = { playing: false, stalled: false }; if (sm) { var net = this.src, self = this, done = false; this.src = ''; var use = function (u) { if (done) return; done = true; self.src = u; self.setState({ src: u }); setTimeout(function () { self.tryPlay(); }, 60); }; fetch(net, { cache: 'force-cache', priority: 'high' }).then(function (r) { if (!r.ok) throw 0; return r.blob(); }).then(function (b) { use(URL.createObjectURL(b.type === 'video/mp4' ? b : new Blob([b], { type: 'video/mp4' }))); }).catch(function () { use(net); }); setTimeout(function () { use(net); }, 12000); } }
 componentDidMount() { this.onR = () => this.check(); window.addEventListener('resize', this.onR); document.addEventListener('visibilitychange', this.onR); this.bind(); }
 componentWillUnmount() { clearInterval(this.bi); clearTimeout(this.ts); window.removeEventListener('resize', this.onR); document.removeEventListener('visibilitychange', this.onR); }
 vid() { try { return document.querySelector('video.csv'); } catch (e) { return null; } }
@@ -157,7 +157,7 @@ renderVals() {
 <script>
 (function(){
   // Full-screen reel viewer: tap the reel or the "Full screen" button.
-  var BIG={"assets/57c4bdf595bc63311f6304604fdede6e.mp4": "assets/6fc10b4bbe717f0349fc79cbf54a038b.mp4", "assets/6fc10b4bbe717f0349fc79cbf54a038b.mp4": "assets/6fc10b4bbe717f0349fc79cbf54a038b.mp4"};
+  var BIG={"assets/57c4bdf595bc63311f6304604fdede6e.mp4": "assets/e50e92f264e5c253215adcc7a9e8fe8e.mp4", "assets/e50e92f264e5c253215adcc7a9e8fe8e.mp4": "assets/e50e92f264e5c253215adcc7a9e8fe8e.mp4"};
   var ICON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';
   function heroVid(){ return document.querySelector('.hero video.csv'); }
   function open(){
