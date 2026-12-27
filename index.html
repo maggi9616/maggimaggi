@@ -646,6 +646,7 @@ const P = [
 { title: 'Rhinomotive — Brand Launch', tags: 'Product brand · Launch · Event', cats: ['Automotive','Branding'], img: 'a997bfa4374a33de46650ce31de67ced.jpg', link: '145421411/RHINOMOTIVE' },
 { title: 'Expo 2020 Dubai', tags: 'Illustration · Merchandise · Brand applications', cats: ['Branding','Print'], img: 'cb7152cadeabe3cee307c113b4b40b85.jpg', link: '113053761/EXPO-2020', cs: 'Case-Expo.dc.html' },
 { title: 'Meraki', tags: 'Brand identity · Packaging · Social media', cats: ['Branding','Packaging'], img: 'b71c1737d32a45deffd99c1759a48be5.jpg', link: '87346433/Meraki', cs: 'Case-Meraki.dc.html' },
+{ title: "Dog's Map", tags: 'App UI · Logo design · Brand reel', cats: ['Branding'], img: 'dm_card.jpg', cs: 'Case-DogsMap.dc.html' },
 ].map((p, i) => ({ ...p, i: i, n: String(i + 1).padStart(2, '0'), img: 'assets/' + p.img, link: p.link ? B + p.link : '', hasLink: !!p.link, hasCs: !!p.cs, noCs: !p.cs, open: () => this.setState({ lb: i }) }));
 const f = this.state.filter;
 const shown = P.filter((p) => f === 'All' || p.cats.indexOf(f) > -1);
