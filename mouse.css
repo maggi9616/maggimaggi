@@ -1,0 +1,6 @@
+/* her own mouse: lime arrow with a black stroke (computers only) */
+@media (hover:hover) and (pointer:fine){
+*,*::before,*::after{cursor:url(assets/mouse.png) 2 2,auto!important;cursor:-webkit-image-set(url(assets/mouse.png) 1x,url(assets/mouse-2x.png) 2x) 2 2,auto!important;cursor:image-set(url(assets/mouse.png) 1x,url(assets/mouse-2x.png) 2x) 2 2,auto!important}
+input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=submit]):not([type=button]):not([type=file]),textarea{cursor:text!important}
+.cmp,.cmp *{cursor:ew-resize!important}
+}
