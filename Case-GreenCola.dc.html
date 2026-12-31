@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://gc.zgo.at 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' https://maggimaggi.goatcounter.com data: blob:; media-src 'self' blob:; font-src 'self' data:; connect-src 'self' https://maggimaggi.goatcounter.com blob:; worker-src 'self' blob:; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://gc.zgo.at 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' https://maggimaggi.goatcounter.com data: blob:; media-src 'self' blob:; font-src 'self' data:; connect-src 'self' https://maggimaggi.goatcounter.com blob:; worker-src 'self' blob:; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Green Cola — Maggi Joseph</title>
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -11,7 +11,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#08080A">
-<script src="vendor/react.production.min.js"></script><script src="vendor/react-dom.production.min.js"></script><script src="runtime.js"></script>
+<script src="vendor/react.production.min.js"></script><script src="vendor/react-dom.production.min.js"></script><script src="runtime.js"></script><script src="open.js"></script>
 <meta name="description" content="Social media and reel design for Green Cola: flavour spins, a phone feed, a 21-second reel with sound and its storyboard.">
 <link rel="canonical" href="https://maggimaggi.com/Case-GreenCola.dc.html">
 <meta property="og:type" content="article">
@@ -27,7 +27,7 @@
 <meta name="twitter:description" content="Social media and reel design for Green Cola: flavour spins, a phone feed, a 21-second reel with sound and its storyboard.">
 <meta name="twitter:image" content="https://maggimaggi.com/assets/og-greencola-fridge.jpg">
 <link rel="manifest" href="/site.webmanifest">
-<script data-goatcounter="https://maggimaggi.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script data-goatcounter-settings='{"allow_frame": true}' data-goatcounter="https://maggimaggi.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
 <x-dc>
@@ -139,7 +139,7 @@ check() {
   if (shown) { this.tryPlay(); } else { try { var v = this.vid(); if (v) v.pause(); } catch (e) {} }
 }
 renderVals() {
-  return { soundLabel: this.state.blocked ? 'Tap for sound' : this.state.sound ? 'Sound off' : 'Sound on', toggleSound: () => { var v = this.vid(); if (!v) return; var on = !(this.state.sound && !this.blocked); this.blocked = false; this.state.sound = on; v.dataset.snd = on ? '1' : ''; v.muted = !on; if (on && !this.state.paused) { var r = v.play(); if (r && r.catch) r.catch(function () {}); } this.setState({ sound: on, blocked: false }); }, reelSrc: this.src, playing: this.state.playing, cover: !this.state.playing, stalled: !this.state.playing && this.state.stalled,
+  return { soundLabel: this.state.blocked || !this.state.sound ? 'Unmute' : 'Mute', toggleSound: () => { var v = this.vid(); if (!v) return; var on = !(this.state.sound && !this.blocked); this.blocked = false; this.state.sound = on; v.dataset.snd = on ? '1' : ''; v.muted = !on; if (on && !this.state.paused) { var r = v.play(); if (r && r.catch) r.catch(function () {}); } this.setState({ sound: on, blocked: false }); }, reelSrc: this.src, playing: this.state.playing, cover: !this.state.playing, stalled: !this.state.playing && this.state.stalled,
     pauseLabel: this.state.paused ? 'Play' : 'Pause', togglePause: () => { var v = this.vid(); if (!v) return; var p = !v.paused; this.state.paused = p; v.dataset.up = p ? '1' : ''; if (p) v.pause(); else this.tryPlay(); this.setState({ paused: p }); },
     replay: () => { this.state.paused = false; this.setState({ paused: false }); try { var u = this.vid(); if (u) u.dataset.up = ''; } catch (e) {} try { var v = this.vid(); if (v) v.currentTime = 0; } catch (e) {} this.tryPlay(); } };
 }
